@@ -1,0 +1,134 @@
+MERIDIAN PROPERTY CO. — DEMO / PLACEHOLDER CONTENT
+These five listings are fictional demo records for manually entering through the CMS.
+They are not verified Meridian Property Co. listings. Image URLs use stable Unsplash source images and should be
+uploaded and labelled through the existing CMS gallery workflow.
+
+======================================================================
+1. Lekki Garden Duplex (DEMO)
+======================================================================
+Listing type: For Sale
+Property type: 4-bedroom detached duplex
+Price: 1420500
+Rent frequency: Not applicable
+Location: Lekki Phase 1, Lagos
+Bedrooms: 4
+Bathrooms/toilets: 5
+Square footage: 3200
+Year built: 2021
+Short description: A bright family duplex with generous living spaces, a fitted kitchen and a private garden in a secure Lekki Phase 1 neighbourhood.
+Why this property stands out:
+- Private landscaped garden
+- Open-plan living and dining area
+- Fitted kitchen with breakfast bar
+- Gated estate with 24-hour security
+Amenities/features: Private garden; fitted kitchen; estate security; covered parking; guest suite
+Status: Published
+Images:
+Exterior — https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop
+Living Room — https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop
+Kitchen — https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1600&auto=format&fit=crop
+Master Bedroom — https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1600&auto=format&fit=crop
+
+======================================================================
+2. Victoria Island Skyline Apartment (DEMO)
+======================================================================
+Listing type: For Rent
+Property type: 3-bedroom serviced apartment
+Price: 500000
+Rent frequency: Per Month
+Location: Victoria Island, Lagos
+Bedrooms: 3
+Bathrooms/toilets: 4
+Square footage: 1850
+Year built: 2022
+Short description: A polished serviced apartment with skyline views, bright interiors and quick access to Victoria Island offices, restaurants and the waterfront.
+Why this property stands out:
+- Floor-to-ceiling windows with city views
+- Fully fitted contemporary kitchen
+- Residents' gym and swimming pool
+- Reliable power and concierge service
+Amenities/features: Gym; swimming pool; concierge; fitted kitchen; balcony; 24-hour power
+Status: Published
+Images:
+Exterior — https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=1600&auto=format&fit=crop
+Living Room — https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop
+Kitchen — https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1600&auto=format&fit=crop
+Bedroom — https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1600&auto=format&fit=crop
+
+======================================================================
+3. Abuja Hillside Family Home (DEMO)
+======================================================================
+Listing type: For Sale
+Property type: 5-bedroom contemporary detached house
+Price: 25000000
+Rent frequency: Not applicable
+Location: Katampe, Abuja
+Bedrooms: 5
+Bathrooms/toilets: 6
+Square footage: 5100
+Year built: 2020
+Short description: An expansive contemporary home with calm neutral finishes, a generous compound and elevated views across a quiet Katampe neighbourhood.
+Why this property stands out:
+- Elevated position with long views
+- Large family lounge and dining room
+- Private swimming pool and terrace
+- Staff quarters and ample parking
+Amenities/features: Swimming pool; terrace; staff quarters; fitted kitchen; study; secure compound
+Status: Published
+Images:
+Exterior — https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1600&auto=format&fit=crop
+Lounge — https://images.unsplash.com/photo-1600607688969-a5bfcd646154?q=80&w=1600&auto=format&fit=crop
+Kitchen — https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1600&auto=format&fit=crop
+Bedroom — https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=1600&auto=format&fit=crop
+
+======================================================================
+4. Ikeja Courtyard Townhouse (DEMO)
+======================================================================
+Listing type: For Rent
+Property type: 4-bedroom terrace townhouse
+Price: 2000000
+Rent frequency: Per Year
+Location: GRA Ikeja, Lagos
+Bedrooms: 4
+Bathrooms/toilets: 5
+Square footage: 2900
+Year built: 2019
+Short description: A well-kept terrace townhouse with a private courtyard, generous bedrooms and an easy commute to Ikeja business districts and the airport.
+Why this property stands out:
+- Quiet private courtyard
+- Spacious ensuite bedrooms
+- Family kitchen with utility area
+- Secure gated compound near key amenities
+Amenities/features: Courtyard; fitted kitchen; utility room; estate security; visitor parking
+Status: Published
+Images:
+Exterior — https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1600&auto=format&fit=crop
+Living Room — https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop
+Kitchen — https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1600&auto=format&fit=crop
+Bedroom — https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1600&auto=format&fit=crop
+
+======================================================================
+5. Yaba Creative Loft (DEMO)
+======================================================================
+Listing type: For Rent
+Property type: 2-bedroom loft apartment
+Price: 100000
+Rent frequency: Per Week
+Location: Yaba, Lagos
+Bedrooms: 2
+Bathrooms/toilets: 2
+Square footage: 1280
+Year built: 2023
+Short description: A design-led loft with double-height living space, warm finishes and a flexible work nook close to Yaba's creative and technology district.
+Why this property stands out:
+- Double-height living room
+- Flexible home office nook
+- Private rooftop terrace
+- Keyless entry and dedicated parking
+Amenities/features: Rooftop terrace; home office; keyless entry; resident parking; backup power
+Status: Published
+Images:
+Exterior — https://images.unsplash.com/photo-1600607688969-a5bfcd646154?q=80&w=1600&auto=format&fit=crop
+Living Room — https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1600&auto=format&fit=crop
+Kitchen — https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=1600&auto=format&fit=crop
+Bedroom — https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1600&auto=format&fit=crop

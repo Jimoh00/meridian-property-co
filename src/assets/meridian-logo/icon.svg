@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Meridian Property Co. real estate icon">
+  <!-- Outer ring - refined circle, open at bottom-left for swoosh -->
+  <path d="M 16 82 A 50 50 0 1 1 106 74" fill="none" stroke="#1A9DD9" stroke-width="9.5" stroke-linecap="round"/>
+  <!-- Rear skyscrapers -->
+  <g fill="#1A9DD9">
+    <!-- left tower -->
+    <path d="M38 78 V38 L44 36 L44 30 L52 30 L52 78 Z"/>
+    <!-- middle tall tower -->
+    <path d="M55 78 V18 L67 10 L79 14 L79 78 Z"/>
+    <!-- right tower -->
+    <path d="M82 78 V34 L88 31 L94 34 L94 78 Z"/>
+  </g>
+  <!-- Tower negative-space windows (knockouts) -->
+  <g fill="#FFFFFF">
+    <rect x="58.5" y="22" width="5" height="48" rx="1"/>
+    <rect x="85" y="39" width="3.6" height="33" rx="1"/>
+  </g>
+  <!-- Rear shadow buildings in dark for depth -->
+  <g fill="#14202B">
+    <rect x="46" y="52" width="7" height="26"/>
+    <rect x="76" y="46" width="7" height="32"/>
+  </g>
+  <!-- Front houses -->
+  <g>
+    <!-- left house body -->
+    <path d="M8 89.5 L29 70 L50 89.5 L48 89.5 L48 103 L10 103 Z" fill="#14202B"/>
+    <!-- left roof -->
+    <path d="M4 90 L29 68.5 L54 90 L46.5 90 L29 75.5 L11.5 90 Z" fill="#B9C0C9"/>
+    <!-- right house body -->
+    <path d="M48 83 L69 64 L90 83 L90 103.5 L48 103.5 Z" fill="#14202B"/>
+    <!-- right roof -->
+    <path d="M44 83.5 L69 61.5 L94 83.5 L86.5 83.5 L69 69 L51.5 83.5 Z" fill="#C8CFD7"/>
+  </g>
+  <!-- Windows -->
+  <g fill="#1A9DD9">
+    <rect x="24" y="91" width="5.2" height="5.2" rx="0.8"/>
+    <rect x="30.5" y="91" width="5.2" height="5.2" rx="0.8"/>
+    <rect x="24" y="97.5" width="5.2" height="5.2" rx="0.8"/>
+    <rect x="30.5" y="97.5" width="5.2" height="5.2" rx="0.8"/>
+    <rect x="75" y="87" width="4.6" height="4.6" rx="0.8"/>
+    <rect x="81" y="87" width="4.6" height="4.6" rx="0.8"/>
+    <rect x="75" y="93" width="4.6" height="4.6" rx="0.8"/>
+    <rect x="81" y="93" width="4.6" height="4.6" rx="0.8"/>
+    <rect x="75" y="99" width="4.6" height="4.6" rx="0.8"/>
+    <rect x="81" y="99" width="4.6" height="4.6" rx="0.8"/>
+  </g>
+  <!-- Bottom swoosh wave -->
+  <path d="M6 107 C 28 91, 52 91, 72 98.5 C 88 104, 100 103, 111 90" fill="none" stroke="#1A9DD9" stroke-width="5.2" stroke-linecap="round"/>
+</svg>
